@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusDrive - File Vault</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>CampusDrive</h2>
+        <nav>
+            <button onclick="showSection('dashboard')">Dashboard</button>
+            <button onclick="showSection('files')">My Files</button>
+            <button onclick="showSection('activity')">Activity</button>
+            <button onclick="logout()">Logout</button>
+        </nav>
+    </header>
+
+    <main>
+    <section id="auth">
+        <div class="storage-card">
+            <h1>Welcome to CampusDrive</h1>
+            <p>Secure file storage for your campus.</p>
+
+            <h3>Login</h3>
+            <input type="email" id="loginEmail" placeholder="Email">
+            <input type="password" id="loginPassword" placeholder="Password">
+            <button onclick="login()">Login</button>
+
+            <hr>
+
+            <h3>Create Account</h3>
+            <input type="text" id="signupName" placeholder="Your Name">
+            <input type="email" id="signupEmail" placeholder="Email">
+            <input type="password" id="signupPassword" placeholder="Password">
+            <input type="text" id="tenantName" placeholder="Club / Department Name">
+            <button onclick="signup()">Sign Up</button>
+
+            <hr>
+
+            <h3>Join Existing Club</h3>
+            <input type="text" id="inviteCode" placeholder="Invite Code">
+            <button onclick="joinTenant()">Join Club</button>
+        </div>
+    </section>
+
+    <section id="dashboard" class="hidden">
+        <h1>Welcome to CampusDrive</h1>
+        <p>Your secure campus file storage.</p>
+
+        <div class="storage-card">
+            <h3>Storage Usage</h3>
+            <p id="storageText">0 MB / 15 MB</p>
+            <div class="progress">
+                <div id="storageBar"></div>
+            </div>
+        </div>
+
+        <div class="upload-card">
+            <h3>Upload a File</h3>
+            <input type="file" id="fileInput"
+                accept=".pdf,.png,.jpg,.jpeg,.docx">
+            <button onclick="uploadFile()">Upload</button>
+        </div>
+    </section>
+
+    <section id="files" class="hidden">
+        <h1>My Files</h1>
+        <div id="fileList"></div>
+    </section>
+
+    <section id="activity" class="hidden">
+        <h1>Recent Activity</h1>
+        <div id="activityList"></div>
+    </section>
+</main>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
