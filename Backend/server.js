@@ -29,9 +29,9 @@ app.get("/", (req, res) => {
 
 app.get("/health", (req, res) => {
     res.status(200).json({
-        status: "OK",
-        message: "CampusDrive backend is running",
-        problem: 3
+        roll_no: "2503201000060",
+        problem: 3,
+        commit: process.env.RENDER_GIT_COMMIT || "local"
     });
 });
 
