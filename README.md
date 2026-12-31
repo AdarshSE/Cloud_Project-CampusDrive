@@ -125,10 +125,10 @@ Configure the following environment variables:
 
 ```env
 PORT=3000
-MONGODB_URI=your_mongodb_connection_string
-JWT_SECRET=your_jwt_secret
-SUPABASE_URL=your_supabase_project_url
-SUPABASE_SERVICE_ROLE_KEY=your_supabase_secret_key
+MONGODB_URI=my_mongodb_connection_string
+JWT_SECRET=my_jwt_secret
+SUPABASE_URL=my_supabase_project_url
+SUPABASE_SERVICE_ROLE_KEY=my_supabase_secret_key
 ```
 
 Start the backend:
