@@ -50,3 +50,16 @@ Open `Frontend/index.html` using Live Server.
 
 ## Project Status
 Core backend and frontend features implemented. Deployment and final documentation are in progress.
+
+## Live Demo
+
+- Frontend: https://cloudproject-campusdrive-frontend.vercel.app/
+- Backend: https://cloud-project-campusdrive.onrender.com/
+- Health Check: https://cloud-project-campusdrive.onrender.com/health
+
+## System Architecture
+
+![CampusDrive Architecture](docs/CampusDrive_Architecture.png)
+
+Architecture diagram is also available in PDF format:
+[Download Architecture PDF](docs/CampusDrive_Architecture.pdf)
